@@ -3,7 +3,7 @@
 void
 view_init(view_t *v)
 {
-    v->center_re = -0.5;      /* set spans -2.5 to 1.0; -0.5 centres it on screen */
+    v->center_re = -0.5;      /* shows -2.25 to 1.25, with room around the set */
     v->center_im = 0.0;
     v->scale = 3.5 / WIDTH;   /* 3.5 complex units covers the interesting width */
 }

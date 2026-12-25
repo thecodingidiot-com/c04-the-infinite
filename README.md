@@ -43,7 +43,7 @@ Compile with `gcc -Wall -Wextra -g -std=c99`, no warnings.
 
 **Colour schemes:**
 - Linear — escape count mapped to hue via HSV, full colour wheel
-- Smooth — fractional escape value using final magnitude eliminates
+- Smooth — fractional escape value using final magnitude softens
   banding; press `C` to toggle
 
 **Controls:**
