@@ -43,7 +43,7 @@ Compile with `gcc -Wall -Wextra -g -std=c99`, no warnings.
 
 **Colour schemes:**
 - Linear — escape count mapped to hue via HSV, full colour wheel
-- Smooth — fractional escape value using final magnitude eliminates
+- Smooth — fractional escape value using final magnitude softens
   banding; press `C` to toggle
 
 **Controls:**
@@ -82,8 +82,8 @@ means the platform separation rule has been violated.
 iteration counts for `mandelbrot()`, `julia()`, and `burning_ship()`.
 All three functions take a `double *mag_out` parameter — pass `NULL`
 where the magnitude is not needed. The escape condition is strictly
-`sq > 4.0` (not `>= 4.0`); a `>=` in your code will produce off-by-one
-failures.
+`sq > 4.0` (not `>= 4.0`); a `>=` in your code fails on the points
+that sit exactly on the radius.
 
 **Suite 2 — viewport mapping.** Given a freshly initialised `view_t`,
 verifies that `pixel_to_re(WIDTH/2, &v)` returns `center_re` and
